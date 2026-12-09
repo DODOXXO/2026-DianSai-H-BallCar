@@ -1,6 +1,8 @@
 OBJ/
 Objects/
-Listings/
+**/Listings/
+**/DebugConfig/
+
 *.axf
 *.hex
 *.bin
@@ -10,6 +12,7 @@ Listings/
 *.lst
 *.map
 *.crf
+
 *.uvguix.*
 *.uvoptx
 *.scvd
