@@ -1,0 +1,15 @@
+OBJ/
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.elf
+*.o
+*.d
+*.lst
+*.map
+*.crf
+*.uvguix.*
+*.uvoptx
+*.scvd
